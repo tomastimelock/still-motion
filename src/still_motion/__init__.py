@@ -15,7 +15,7 @@ from still_motion.ken_burns import KenBurns
 from still_motion.models import Motion, OverlayElement
 from still_motion.slideshow import Slideshow
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "KenBurns",
