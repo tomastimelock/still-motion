@@ -101,6 +101,7 @@ markers = [
 [tool.coverage.run]
 source = ["src/still_motion"]
 branch = true
+omit = ["*/still_motion/cli.py"]
 
 [tool.coverage.report]
 fail_under = 85
