@@ -1,0 +1,15 @@
+include README.md
+include LICENSE
+include pyproject.toml
+recursive-include src *.py
+recursive-include src *.pyi
+exclude tests
+prune tests
+exclude benchmarks
+prune benchmarks
+exclude .github
+prune .github
+exclude specs
+prune specs
+exclude docs
+prune docs
